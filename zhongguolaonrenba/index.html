@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国老女人_熟龄女性生活与银龄风采_中国老女人岁月人生</title>
+<meta name="description" content="中国老女人主题人文站点，记录熟龄女性的岁月故事、生活智慧与银龄风采，呈现中国老女人的家庭担当、手艺传承与晚年乐趣。">
+<meta name="keywords" content="中国老女人,熟龄女性,银龄风采,岁月人生">
+<meta name="author" content="中国老女人">
+<link rel="canonical" href="https://www.zhongguolaonvren.example/">
+<meta property="og:title" content="中国老女人_熟龄女性生活与银龄风采_中国老女人岁月人生">
+<meta property="og:description" content="记录中国老女人的岁月故事、生活智慧与银龄风采，呈现熟龄女性的家庭担当、手艺传承与晚年乐趣。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#8a3b52;
+  --brand-deep:#5e2438;
+  --brand-soft:#f3e6ea;
+  --accent:#c98a4b;
+  --ink:#28242a;
+  --ink-2:#4b4550;
+  --muted:#7a7280;
+  --line:#e6dfe3;
+  --bg:#fbf8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(94,36,56,.10);
+  --shadow-sm:0 4px 14px rgba(94,36,56,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 1em}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-family:"Noto Serif SC","Songti SC",Georgia,serif;
+  font-size:1.35rem;font-weight:800;color:var(--brand-deep);letter-spacing:.08em;
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:var(--shadow-sm);
+}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--brand-deep);
+  border-radius:10px;padding:.5rem .75rem;font-size:.9rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 500px at 12% -10%, #f6eef0 0%, transparent 62%),
+    linear-gradient(160deg,#fffafa 0%,#fbf6f7 60%,#f7eef1 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.16em;color:var(--brand);
+  background:var(--brand-soft);padding:.35rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-family:"Noto Serif SC","Songti SC",Georgia,serif;
+  font-size:clamp(1.9rem,4.2vw,3rem);
+  color:var(--brand-deep);letter-spacing:.02em;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:1.06rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.96rem;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(138,59,82,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(138,59,82,.35);outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-8px;bottom:-18px;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow-sm);font-size:.82rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.6rem;
+}
+.hero-badge b{color:var(--brand);font-size:1.05rem}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0 2.6rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;text-align:center;transition:transform .25s,box-shadow .25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-deep);font-family:"Noto Serif SC",serif}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* section generic */
+section{padding:3.4rem 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-tag{font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;display:block;margin-bottom:.4rem}
+.section-head h2{
+  font-family:"Noto Serif SC","Songti SC",Georgia,serif;
+  font-size:clamp(1.5rem,2.8vw,2.05rem);color:var(--brand-deep);margin-bottom:.6rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* story cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.story:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#dfcdd4}
+.story img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.story-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.story h3{font-size:1.12rem;color:var(--brand-deep);margin-bottom:.5rem}
+.story p{font-size:.94rem;color:var(--ink-2);margin-bottom:.9rem}
+.story .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem}
+.tag{
+  font-size:.76rem;padding:.2rem .65rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);border:1px solid transparent;
+}
+.story-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.btn-like,.btn-fav{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;
+  background:transparent;border:1px solid var(--line);color:var(--ink-2);
+  padding:.35rem .7rem;border-radius:999px;cursor:pointer;transition:all .22s;
+}
+.btn-like:hover,.btn-fav:hover{border-color:var(--brand);color:var(--brand)}
+.btn-like.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn-fav.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-like:focus-visible,.btn-fav:focus-visible{outline:3px solid rgba(138,59,82,.3);outline-offset:2px}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-info{font-size:.86rem;color:var(--muted);margin-left:auto}
+
+/* voices */
+.voices{background:linear-gradient(180deg,#fff 0%,#fbf4f6 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.voice{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:transform .25s,box-shadow .25s;
+}
+.voice:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.voice img{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:0 0 58px}
+.voice h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.25rem}
+.voice .meta{font-size:.8rem;color:var(--muted);margin-bottom:.55rem}
+.voice p{font-size:.93rem;color:var(--ink-2);margin-bottom:.7rem}
+.reply-btn{
+  background:transparent;border:1px dashed var(--line);color:var(--brand);
+  font-size:.82rem;padding:.3rem .75rem;border-radius:999px;cursor:pointer;transition:all .22s;
+}
+.reply-btn:hover{border-color:var(--brand);background:var(--brand-soft)}
+.reply-panel{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.reply-panel.open{display:block}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq-item:hover{border-color:#dfcdd4;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .ind{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;font-size:.94rem;color:var(--ink-2);
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.about-copy h2{
+  font-family:"Noto Serif SC",serif;font-size:clamp(1.5rem,2.8vw,2rem);
+  color:var(--brand-deep);margin-bottom:.9rem;
+}
+.about-copy p{color:var(--ink-2)}
+.about-list{display:grid;gap:.7rem;margin-top:1.1rem}
+.about-list li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2)}
+.about-list li::before{content:"◆";color:var(--accent);font-size:.75rem;margin-top:.4rem}
+
+/* newsletter */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:24px;padding:2.6rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{font-family:"Noto Serif SC",serif;font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:.6rem}
+.cta p{color:rgba(255,255,255,.85);margin:0}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;min-width:0;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;font-family:inherit;
+}
+.subscribe input::placeholder{color:rgba(255,255,255,.65)}
+.subscribe input:focus{outline:2px solid rgba(255,255,255,.6);outline-offset:1px}
+.subscribe .btn-primary{background:#fff;color:var(--brand-deep)}
+.subscribe .btn-primary:hover{background:#f6eef1}
+.form-msg{font-size:.85rem;margin-top:.6rem;min-height:1.2em;color:#ffe9c9}
+
+/* footer */
+footer.site-foot{
+  background:#2a1f24;color:#d8cdd2;padding:3rem 0 1.6rem;margin-top:3rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h3{font-size:.95rem;color:#fff;margin-bottom:.9rem;letter-spacing:.05em}
+.foot-grid p{font-size:.9rem;color:#b9aab0;line-height:1.9}
+.foot-grid li{font-size:.9rem;color:#b9aab0;margin-bottom:.5rem}
+.foot-grid a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9a8b91;
+}
+
+/* toast / modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(40,26,32,.55);display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .28s;z-index:130;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:var(--card);border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow);transform:translateY(14px);transition:transform .28s;
+}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{color:var(--brand-deep);margin-bottom:.6rem}
+.modal-card p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.6rem 1.3rem;font-size:.9rem;cursor:pointer;font-family:inherit;
+}
+.modal-close:hover{background:var(--brand-deep)}
+
+/* back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-sm);z-index:100;
+  opacity:0;pointer-events:none;transition:all .28s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* count-pill */
+.count-pill{font-size:.8rem;color:var(--muted)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0 2.8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2rem}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem;gap:.3rem;
+    display:none;box-shadow:var(--shadow-sm);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px}
+  .grid-3{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.8rem}
+  .voice{flex-direction:column}
+  .voice img{width:52px;height:52px;flex:0 0 52px}
+  .filter-info{margin-left:0;width:100%}
+  section{padding:2.6rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero-badge{position:static;margin-top:.9rem;display:inline-flex}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.7rem}
+  .btn{width:100%}
+  .hero-actions .btn{flex:1 1 100%}
+  .stat b{font-size:1.35rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中国老女人",
+  "url":"https://www.zhongguolaonvren.example/",
+  "description":"记录中国老女人的岁月故事、生活智慧与银龄风采，呈现熟龄女性的家庭担当、手艺传承与晚年乐趣。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhongguolaonvren.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"中国老女人",
+    "logo":"https://www.zhongguolaonvren.example/logo.png"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="中国老女人 品牌标识">
+      <span class="mark" aria-hidden="true">岁</span>
+      <span>中国老女人</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#voices">银龄声音</a></li>
+        <li><a href="#craft">智慧与手艺</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">熟龄女性 · 岁月人生</span>
+        <h1 id="hero-title">中国老女人，把日子过成<span>温润的光</span></h1>
+        <p class="hero-lead">她们在灶台边守住一家人的口味，在针线里缝进几代人的记忆，也在社区广场与课堂里重新出发。这里记录中国老女人的真实日常、生活智慧与银龄风采，让熟龄女性的岁月人生被看见、被尊重、被传述。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读人物故事</a>
+          <a class="btn btn-ghost" href="#voices">听听她们的声音</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1000&q=70" alt="一位中国老女人在暖光中微笑，展现熟龄女性的从容与银龄风采" width="1000" height="750" loading="eager">
+        <figcaption class="hero-badge"><b>38</b> 位熟龄受访者 · 岁月人生实录</figcaption>
+      </figure>
+    </div>
+    <div class="container">
+      <div class="stats" aria-label="站点数据概览">
+        <div class="stat"><b>126</b><span>已刊发人物故事</span></div>
+        <div class="stat"><b>42</b><span>手艺人访谈记录</span></div>
+        <div class="stat"><b>18</b><span>城市与乡镇走访</span></div>
+        <div class="stat"><b>9</b><span>年持续记录</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">人物故事</span>
+        <h2 id="stories-title">走近中国老女人：不同年纪，同一种笃定</h2>
+        <p>每一段熟龄人生都有自己的节奏。她们或守着一门手艺，或照顾一屋子亲戚，或把退休后的时间重新分配给自己。点击下方的标签，看看你最感兴趣的中国老女人故事。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="故事标签筛选">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="家庭" type="button">家庭担当</button>
+        <button class="chip" data-filter="手艺" type="button">手艺传承</button>
+        <button class="chip" data-filter="晚年" type="button">晚年生活</button>
+        <button class="chip" data-filter="城市" type="button">城市记录</button>
+        <span class="filter-info" id="filterInfo">共显示 6 篇</span>
+      </div>
+
+      <div class="grid-3" id="storyGrid">
+
+        <article class="story" data-tags="家庭 城市">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=70" alt="中国老女人在厨房准备家常饭菜，映出熟龄女性的家庭担当" width="800" height="500" loading="lazy">
+          <div class="story-body">
+            <div class="tags"><span class="tag">家庭</span><span class="tag">城市</span></div>
+            <h3>李秀兰：四代同堂的厨房主心骨</h3>
+            <p>六十七岁的李秀兰每天清晨五点起床，把一家人当天的口味记在小本子上。她说，中国老女人的本事不在做了多少菜，而在记得谁不吃辣、谁爱喝汤。她的厨房是家里的议事厅，也是节庆时分最热闹的地方。</p>
+            <div class="story-foot">
+              <button class="btn-like" type="button" data-count="128" aria-pressed="false">♥ <span>128</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="手艺">
+          <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?auto=format&fit=crop&w=800&q=70" alt="中国老女人在窗边缝制布艺，呈现熟龄手艺人的专注" width="800" height="500" loading="lazy">
+          <div class="story-body">
+            <div class="tags"><span class="tag">手艺</span></div>
+            <h3>周桂英：一针一线缝了四十年</h3>
+            <p>周桂英的针线篮里放着上百种颜色的线。从嫁衣到儿童虎头鞋，她做的物件多半不卖，只送给相识的人。她认为，中国老女人手里传下来的不是款式，而是耐性和祝福。如今她在社区教年轻人锁边，学生从三人变成二十人。</p>
+            <div class="story-foot">
+              <button class="btn-like" type="button" data-count="96" aria-pressed="false">♥ <span>96</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="晚年 城市">
+          <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=800&q=70" alt="中国老女人在社区课堂学习唱歌，展现银龄风采" width="800" height="500" loading="lazy">
+          <div class="story-body">
+            <div class="tags"><span class="tag">晚年</span><span class="tag">城市</span></div>
+            <h3>陈慧芳：六十岁开始学声乐</h3>
+            <p>退休前，陈慧芳从没在众人面前唱过歌。六十三岁那年，她报名社区合唱团，第一次站上台时手心全是汗。三年过去，现在是团里的女低音领唱。她笑称，中国老女人的晚年可以很安静，也可以很响亮。</p>
+            <div class="story-foot">
+              <button class="btn-like" type="button" data-count="213" aria-pressed="false">♥ <span>213</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="家庭 手艺">
+          <img src="https://images.unsplash.com/photo-1581579438747-104c53d7fbc4?auto=format&fit=crop&w=800&q=70" alt="中国老女人在菜园整理新鲜蔬菜，记录熟龄生活智慧" width="800" height="500" loading="lazy">
+          <div class="story-body">
+            <div class="tags"><span class="tag">家庭</span><span class="tag">手艺</span></div>
+            <h3>王淑珍：院子里的四季腌菜课</h3>
+            <p>王淑珍的小院有一排陶缸，春天腌菜心，秋天晒萝卜。邻里都来讨教，她干脆写下流程贴在门后。她说，腌菜要看天气，也要看心情。中国老女人的经验是这样一点点落下的，写在手上，也写在坛子里。</p>
+            <div class="story-foot">
+              <button class="btn-like" type="button" data-count="74" aria-pressed="false">♥ <span>74</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="晚年">
+          <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=800&q=70" alt="中国老女人在晨光中散步锻炼，呈现健康晚年状态" width="800" height="500" loading="lazy">
+          <div class="story-body">
+            <div class="tags"><span class="tag">晚年</span></div>
+            <h3>张美娟：晨练队里的“计时员”</h3>
+            <p>张美娟带着一只旧秒表，负责给晨练队的拉伸环节计时。她坚持八年，队伍从五人长到四十多人。她常说，中国老女人要先把身体养好，才有余力照顾别人。她的保温杯里永远泡着温水，口袋里装着纸和笔。</p>
+            <div class="story-foot">
+              <button class="btn-like" type="button" data-count="158" aria-pressed="false">♥ <span>158</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="城市 家庭">
+          <img src="https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=800&q=70" alt="中国老女人在 bookstore 翻看旧相册，回忆熟龄岁月" width="800" height="500" loading="lazy">
+          <div class="story-body">
+            <div class="tags"><span class="tag">城市</span><span class="tag">家庭</span></div>
+            <h3>刘玉梅：把旧相册整理成家庭档案</h3>
+            <p>刘玉梅用两年时间，把家里散落的照片按年份装进相册，还给每张照片写上一句注脚。她说，中国老女人最怕的不是变老，而是没人记得。整理完最后一页时，她给孙辈做了一顿长面，说以后你们慢慢看。</p>
+            <div class="story-foot">
+              <button class="btn-like" type="button" data-count="189" aria-pressed="false">♥ <span>189</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">银龄声音</span>
+        <h2 id="voices-title">她们说话的口气，就是中国老女人的样子</h2>
+        <p>这些短句来自采访现场与留言板。点开“展开回应”，可以看到我们整理过的补充片段。</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="voice">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=200&q=70" alt="受访中国老女人肖像，神态平和" width="200" height="200" loading="lazy">
+          <div>
+            <h3>赵淑琴 · 七十二岁</h3>
+            <div class="meta">江苏 · 退休教师</div>
+            <p>“年轻的时候总想着把家里人都安排好，后来才明白，把自己也安排进去，才叫安排好。”</p>
+            <button class="reply-btn" type="button">展开回应</button>
+            <div class="reply-panel">她带过四届毕业班，退休后给邻里的孩子义务辅导作文。她说中国老女人的耐心是从讲台上练出来的，一辈子的课，最后讲给自己听。</div>
+          </div>
+        </div>
+
+        <div class="voice">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=70" alt="熟龄女性在会议桌前交流，展现银龄风采" width="200" height="200" loading="lazy">
+          <div>
+            <h3>孙丽华 · 六十五岁</h3>
+            <div class="meta">四川 · 社区志愿者</div>
+            <p>“别人叫我阿姨，我答应得响亮。这个称呼里头，有信任。”</p>
+            <button class="reply-btn" type="button">展开回应</button>
+            <div class="reply-panel">她负责社区独居老人的探访，记事本上写着每户的用药时间。她说中国老女人之间的照应，比制度更细，比电话更近。</div>
+          </div>
+        </div>
+
+        <div class="voice">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=70" alt="中国老女人在户外看风景，记录晚年生活" width="200" height="200" loading="lazy">
+          <div>
+            <h3>吴秀英 · 六十九岁</h3>
+            <div class="meta">福建 · 茶农</div>
+            <p>“采茶的时节一到，手就自己知道往哪儿去，不用想。”</p>
+            <button class="reply-btn" type="button">展开回应</button>
+            <div class="reply-panel">她跟着季节过日子，春茶、夏晒、秋收，年年如此。她说，中国老女人和土地一样，慢慢来，才不会荒。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">智慧与手艺</span>
+        <h2 id="craft-title">中国老女人留下的生活经验，还在被重新用起来</h2>
+        <p>从饮食到缝补，从待客到理财，熟龄女性积累的方法在今天依然有效。我们把它们拆成可操作的小段落，供你参考和使用。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="中国老女人准备的时令家常菜，体现熟龄饮食智慧" width="800" height="500" loading="lazy">
+          <div class="story-body">
+            <h3>吃饭：跟着时令调整口味</h3>
+            <p>很多中国老女人买菜不看菜单，看当天的菜摊。她们知道什么时候该清淡，什么时候该温补，也懂得把剩菜变成第二天的面浇头。这种经验不复杂，却让一家人的餐桌四季有序。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=800&q=70" alt="中国老女人在晾晒衣物与布料，展示居家手艺" width="800" height="500" loading="lazy">
+          <div class="story-body">
+            <h3>修补：东西坏了先想能不能改</h3>
+            <p>一件旧毛衣可以先拆线，再织成护膝；一只裂口的瓷碗，可以改成养花的小盆。中国老女人的节俭不是舍不得，而是知道物件的脾气，也愿意为它多想一步。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1517027124255-1dca2b2f0f1c?auto=format&fit=crop&w=800&q=70" alt="中国老女人在社区活动中与年轻人交流，传递熟龄智慧" width="800" height="500" loading="lazy">
+          <div class="story-body">
+            <h3>待人：把话说软，把事做实</h3>
+            <p>邻里起摩擦，中国老女人常做中间人。她们先递一杯水，再慢慢把两家的话各自说一遍。事情未必立刻解决，但火气先降下来。这种沟通方式，是几十年人情往返磨出来的。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="timeline-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">岁月节点</span>
+        <h2 id="timeline-title">中国老女人的人生节奏，通常有这几个转弯</h2>
+        <p>不同人走的路不同，但这几个节点常常重合。了解它们，也更容易理解熟龄女性今天在想什么。</p>
+      </div>
+      <div class="grid-3">
+        <div class="stat" style="text-align:left;padding:1.4rem">
+          <b style="font-size:1.1rem;display:inline">三十到四十岁</b>
+          <p style="margin-top:.6rem;font-size:.94rem;color:var(--ink-2)">家庭与工作两头兼顾，中国老女人常常把自己的需求排在最后。她们开始学会在忙碌中留一点缝隙，给自己喘口气。</p>
+        </div>
+        <div class="stat" style="text-align:left;padding:1.4rem">
+          <b style="font-size:1.1rem;display:inline">五十岁前后</b>
+          <p style="margin-top:.6rem;font-size:.94rem;color:var(--ink-2)">子女逐渐独立，时间重新回到手上。有人开始学画、学舞、学摄影，也有人回到老家照看田地。这是熟龄女性重新认识自己的阶段。</p>
+        </div>
+        <div class="stat" style="text-align:left;padding:1.4rem">
+          <b style="font-size:1.1rem;display:inline">六十岁以后</b>
+          <p style="margin-top:.6rem;font-size:.94rem;color:var(--ink-2)">身份放轻，关系变宽。中国老女人在这一阶段往往成为家庭记忆的保管者、社区里最稳的那个人，也开始认真安排自己的晚年生活。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">常见问答</span>
+        <h2 id="faq-title">关于中国老女人，你可能想知道的几件事</h2>
+        <p>点击问题展开查看回答。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么用“中国老女人”这个词？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">这是对熟龄中国女性的一种直接称呼。我们更愿意把它理解为一种生活阶段和身份，而不是判断。站点记录的是她们的日常、经验和态度，也希望让这个词带上尊重和温度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样参与人物故事征集？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">你可以在页脚的投稿入口提交人物线索，写清楚受访者的年龄段、所在城市和希望记录的主题。我们会先联系确认，再安排文字访谈。所有内容发布前都会与本人核对。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站内内容可以转载吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">欢迎在注明来源和原文链接的前提下非商业性转载。涉及图片和受访者肖像的内容，请先与我们联系确认授权范围，避免给当事人带来困扰。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何选择适合自己的晚年活动？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">先看身体条件和通勤距离，再考虑兴趣。合唱、绘画、太极拳、园艺、读书会都是常见选择。中国老女人的经验是：先去试两次，不必急着报长期班，合适的活动会让你愿意坚持。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?auto=format&fit=crop&w=900&q=70" alt="中国老女人在阳光下阅读，体现熟龄女性的沉静气质" width="900" height="675" loading="lazy">
+      </figure>
+      <div class="about-copy">
+        <span class="section-tag">关于我们</span>
+        <h2 id="about-title">我们记录中国老女人，也记录被时间留下的方法</h2>
+        <p>中国老女人不是一个抽象概念，而是一个个具体的人：会腌菜的王淑珍，会缝补的周桂英，会领唱的陈慧芳。我们走访社区、乡镇与工厂，把她们的讲述整理成文字，尽可能保留原本的口气。</p>
+        <p>站点不追求热闹的标题，更在意内容能不能被家人、邻里和年轻的读者真正用上。每篇故事发布前，都会和当事人核对细节；涉及照片与时，也会确认授权。</p>
+        <ul class="about-list">
+          <li>坚持实地访谈，少用二手转述。</li>
+          <li>尊重当事人意愿，可随时撤下隐私内容。</li>
+          <li>内容免费阅读，不设置付费墙。</li>
+          <li>欢迎读者提供线索与纠错意见。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">每月一封，来自中国老女人的近况</h2>
+          <p>新故事、手艺小教程、社区活动预告，我们会整理成一封简短的邮件。不打扰，随时可退订。</p>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <label class="sr-only" for="subEmail">电子邮箱</label>
+          <input id="subEmail" type="email" placeholder="请输入你的邮箱" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅近况</button>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>中国老女人</h3>
+        <p>记录熟龄女性的岁月故事、生活智慧与银龄风采。愿每一个中国老女人的日常，都被认真对待。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#voices">银龄声音</a></li>
+          <li><a href="#craft">智慧与手艺</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#cta-title">订阅近况</a></li>
+          <li><a href="#top">返回页首</a></li>
+          <li><a href="#voices">读者留言</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>投稿邮箱：<a href="mailto:hello@zhongguolaonvren.example">hello@zhongguolaonvren.example</a></li>
+          <li>内容合作：新闻与访谈</li>
+          <li>更新时间：2026年12月3日</li>
+          <li><button class="reply-btn" type="button" id="openModal" style="padding:.2rem .7rem">投稿说明</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中国老女人 · 熟龄女性生活记录</span>
+      <span>内容仅供阅读参考，人物与机构信息以当事人确认版本为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">投稿说明</h3>
+    <p>欢迎提供中国老女人的故事线索。请写明受访者所在城市、年龄段与希望记录的主题，我们会先与本人确认意愿，再安排访前沟通。文字、照片的使用范围会在发布前逐项确认。</p>
+    <button class="modal-close" type="button" id="closeModal">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  if(navToggle&&navLinks){
+    navToggle.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'× 关闭':'☰ 菜单';
+    });
+    navLinks.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  document.querySelectorAll('.btn-like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      span.textContent=on?base+1:base;
+      if(on){showToast('已点赞，感谢你的回应');}
+    });
+  });
+
+  document.querySelectorAll('.btn-fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var stories=document.querySelectorAll('#storyGrid .story');
+  var filterInfo=document.getElementById('filterInfo');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      var key=chip.getAttribute('data-filter');
+      var shown=0;
+      stories.forEach(function(story){
+        var tags=(story.getAttribute('data-tags')||'').split(' ');
+        var match=(key==='all')||tags.indexOf(key)>-1;
+        story.style.display=match?'flex':'none';
+        if(match){shown++;}
+      });
+      filterInfo.textContent='共显示 '+shown+' 篇';
+    });
+  });
+
+  document.querySelectorAll('.reply-btn').forEach(function(btn){
+    if(!btn.classList.contains('reply-btn')){return;}
+    if(btn.id==='openModal'){return;}
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      if(panel&&panel.classList.contains('reply-panel')){
+        var open=panel.classList.toggle('open');
+        btn.textContent=open?'收起回应':'展开回应';
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var modal=document.getElementById('modal');
+  var openModal=document.getElementById('openModal');
+  var closeModal=document.getElementById('closeModal');
+  openModal.addEventListener('click',function(){
+    modal.classList.add('show');
+    closeModal.focus();
+  });
+  closeModal.addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal){modal.classList.remove('show');}});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('show')){modal.classList.remove('show');}
+  });
+
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var formMsg=document.getElementById('formMsg');
+  if(subForm){
+    subForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      var v=(subEmail.value||'').trim();
+      var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      if(!ok){
+        formMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+        subEmail.focus();
+        return;
+      }
+      formMsg.textContent='订阅成功，下一期近况会发送到 '+v;
+      showToast('订阅成功');
+      subEmail.value='';
+    });
+  }
+
+  var sections=document.querySelectorAll('main section[id]');
+  var navAnchors=document.querySelectorAll('#navLinks a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id=en.target.getAttribute('id');
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
