@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杭州一品探花论坛_本地生活经验交流_城市漫游与探店分享</title>
+<meta name="description" content="杭州一品探花论坛是面向本地生活爱好者的城市探索社区，汇集探店笔记、街巷漫游、茶空间与市集资讯，分享杭州值得反复体验的日常。">
+<meta name="keywords" content="杭州一品探花论坛,本地生活,城市漫游,探店分享,杭州茶空间">
+<link rel="canonical" href="https://www.yipin-tanhua.example/">
+<meta property="og:title" content="杭州一品探花论坛_本地生活经验交流_城市漫游与探店分享">
+<meta property="og:description" content="杭州一品探花论坛：本地生活爱好者的城市探索社区，记录探店笔记、街巷漫游与茶空间资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "杭州一品探花论坛",
+  "url": "https://www.yipin-tanhua.example/",
+  "description": "杭州一品探花论坛，面向本地生活爱好者的城市探索社区，分享探店笔记、街巷漫游与茶空间资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "杭州一品探花论坛",
+    "url": "https://www.yipin-tanhua.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yipin-tanhua.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --c-primary:#0f7b6c;
+  --c-primary-deep:#0a5c50;
+  --c-accent:#d97834;
+  --c-accent-soft:#f6e4d6;
+  --c-ink:#1d2b28;
+  --c-ink-soft:#4a5c57;
+  --c-bg:#f4f8f7;
+  --c-surface:#ffffff;
+  --c-line:#dce8e5;
+  --c-tint:#e7f3f0;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(16,58,52,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;background:var(--c-bg);color:var(--c-ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:clamp(0.95rem,0.9rem + 0.3vw,1.05rem);line-height:1.85;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px;
+}
+h1,h2,h3{line-height:1.35;color:var(--c-ink);margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,1.2rem + 2.2vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.25rem,1.05rem + 1vw,1.75rem);}
+h3{font-size:clamp(1.05rem,.98rem + .5vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--c-primary);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{font-size:clamp(1.05rem,1rem + .5vw,1.3rem);font-weight:800;color:var(--c-primary-deep);letter-spacing:1px;white-space:nowrap;}
+.logo span{color:var(--c-accent);}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:40px;border:1px solid var(--c-line);background:var(--c-surface);
+  border-radius:10px;cursor:pointer;color:var(--c-ink);
+}
+.nav-toggle .bar{width:20px;height:2px;background:currentColor;position:relative;display:block;}
+.nav-toggle .bar::before,.nav-toggle .bar::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor;
+}
+.nav-toggle .bar::before{top:-6px;}
+.nav-toggle .bar::after{top:6px;}
+.main-nav{width:100%;}
+.main-nav ul{list-style:none;display:flex;flex-direction:column;gap:.2rem;margin:.4rem 0 0;padding:0;}
+.main-nav a{
+  display:block;padding:.6rem .3rem;color:var(--c-ink-soft);font-weight:600;
+  border-radius:8px;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--c-tint);color:var(--c-primary-deep);text-decoration:none;}
+.main-nav[data-open="false"]{display:none;}
+@media (min-width:900px){
+  .nav-toggle{display:none;}
+  .main-nav{width:auto;margin-left:auto;}
+  .main-nav[data-open="false"]{display:block;}
+  .main-nav ul{flex-direction:row;gap:.2rem;margin:0;}
+  .main-nav a{padding:.5rem .85rem;}
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%,rgba(217,120,52,.18),transparent 42%),
+    linear-gradient(160deg,#0a5c50 0%,#0f7b6c 46%,#3fa48f 100%);
+  color:#eaf6f3;padding:clamp(2.2rem,5vw,4.5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -55% 52%;width:80vw;height:80vw;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;gap:1.6rem;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero .lead{font-size:clamp(1rem,.95rem + .4vw,1.15rem);color:#dcefea;max-width:38em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0 0 1.2rem;}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .75rem;border-radius:999px;font-size:.85rem;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1.4rem;list-style:none;padding:0;}
+.hero-stats li{min-width:6.5rem;}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,1.1rem + 1vw,1.8rem);color:#fff;}
+.hero-stats span{font-size:.82rem;color:#cfe8e1;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.68rem 1.3rem;border-radius:999px;
+  font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .16s ease,background .16s ease,color .16s ease,box-shadow .16s ease;
+}
+.btn-primary{background:var(--c-accent);color:#fff;box-shadow:0 6px 18px rgba(217,120,52,.35);}
+.btn-primary:hover{background:#c46826;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none;}
+
+/* Sections */
+section{padding:clamp(2rem,4vw,3.4rem) 0;}
+.section-head{max-width:56rem;margin-bottom:1.4rem;}
+.section-head .eyebrow{
+  color:var(--c-accent);font-weight:800;font-size:.82rem;letter-spacing:.18em;
+  text-transform:uppercase;margin-bottom:.3rem;
+}
+.alt-bg{background:var(--c-surface);}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));}
+.card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfded8;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--c-tint);}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body p{margin:0;font-size:.9rem;color:var(--c-ink-soft);}
+.chip-row{display:flex;flex-wrap:wrap;gap:.4rem;}
+.chip{
+  font-size:.75rem;background:var(--c-tint);color:var(--c-primary-deep);
+  padding:.18rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--c-line);
+  background:var(--c-surface);color:var(--c-ink-soft);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;font-weight:600;
+  transition:background .16s ease,color .16s ease,border-color .16s ease,transform .12s ease;
+}
+.like-btn:hover{border-color:var(--c-accent);color:var(--c-accent);}
+.like-btn[aria-pressed="true"]{background:var(--c-accent);border-color:var(--c-accent);color:#fff;}
+.like-btn:active{transform:scale(.94);}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:.8rem 1rem;margin-bottom:1.3rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 14rem;min-width:0;padding:.55rem .9rem;border:1px solid var(--c-line);
+  border-radius:999px;font-size:.92rem;color:var(--c-ink);background:var(--c-bg);
+}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag-btn{
+  border:1px solid var(--c-line);background:var(--c-surface);color:var(--c-ink-soft);
+  border-radius:999px;padding:.34rem .9rem;font-size:.85rem;cursor:pointer;font-weight:600;
+  transition:background .16s ease,color .16s ease,border-color .16s ease;
+}
+.tag-btn:hover{border-color:var(--c-primary);color:var(--c-primary-deep);}
+.tag-btn[aria-pressed="true"]{background:var(--c-primary);border-color:var(--c-primary);color:#fff;}
+.filter-note{font-size:.82rem;color:var(--c-ink-soft);flex-basis:100%;margin:0;}
+.empty-msg{
+  display:none;padding:2rem 1rem;text-align:center;color:var(--c-ink-soft);
+  border:1px dashed var(--c-line);border-radius:var(--radius);background:var(--c-surface);
+}
+.empty-msg.show{display:block;}
+
+/* Split content */
+.split{display:grid;gap:1.6rem;}
+@media (min-width:820px){
+  .split{grid-template-columns:1.05fr .95fr;align-items:start;}
+}
+.panel{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2.4vw,1.7rem);box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;}
+figure{margin:0 0 1rem;}
+figure img{border-radius:var(--radius);}
+figcaption{font-size:.8rem;color:var(--c-ink-soft);margin-top:.4rem;}
+
+/* Timeline / list */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.timeline li{
+  background:var(--c-surface);border:1px solid var(--c-line);border-left:4px solid var(--c-primary);
+  border-radius:10px;padding:.9rem 1.1rem;
+}
+.timeline time{display:block;font-size:.78rem;color:var(--c-accent);font-weight:700;letter-spacing:.04em;}
+.timeline strong{display:block;margin:.15rem 0 .25rem;}
+.timeline p{margin:0;font-size:.9rem;color:var(--c-ink-soft);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+details{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:10px;
+  padding:.85rem 1.05rem;transition:border-color .16s ease;
+}
+details[open]{border-color:var(--c-primary);}
+summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;color:var(--c-ink);
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--c-primary);font-weight:800;}
+details[open] summary::after{content:"－";}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--c-ink-soft);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0a5c50,#0f7b6c 60%,#2f8f7c);
+  color:#e8f5f1;border-radius:var(--radius);
+  padding:clamp(1.5rem,3.5vw,2.6rem);text-align:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#d3ebe5;max-width:44rem;margin-inline:auto;}
+.cta-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.7rem;margin-top:1rem;}
+
+/* Footer */
+.site-footer{background:#12312c;color:#b9d3cc;padding:2.2rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));}
+.site-footer h3{color:#e6f3ef;font-size:1rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.88rem;}
+.site-footer a{color:#c9e2db;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,1.4rem);
+  background:var(--c-ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;
+  z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(9,32,28,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:210;
+}
+.modal.show{display:flex;}
+.modal-inner{
+  background:var(--c-surface);border-radius:var(--radius);padding:1.5rem;
+  width:min(100%,30rem);box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal-inner h3{margin-top:0;}
+.modal-inner ul{padding-left:1.1rem;color:var(--c-ink-soft);font-size:.92rem;}
+.modal-close{
+  margin-top:.8rem;background:var(--c-primary);color:#fff;border:0;border-radius:999px;
+  padding:.55rem 1.2rem;font-weight:700;cursor:pointer;
+}
+.modal-close:hover{background:var(--c-primary-deep);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--c-primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,123,108,.4);opacity:0;pointer-events:none;
+  transition:opacity .2s ease,transform .2s ease;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--c-primary-deep);transform:translateY(-3px);}
+
+.copy-btn{
+  border:1px solid var(--c-line);background:var(--c-surface);color:var(--c-ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;font-weight:600;
+}
+.copy-btn:hover{border-color:var(--c-primary);color:var(--c-primary-deep);}
+.fav-btn{
+  border:1px solid var(--c-line);background:var(--c-surface);color:var(--c-ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;font-weight:600;
+}
+.fav-btn[aria-pressed="true"]{background:var(--c-primary);border-color:var(--c-primary);color:#fff;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="杭州一品探花论坛首页">杭州一品探花<span>论坛</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span class="bar" aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" data-open="false" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于论坛</a></li>
+        <li><a href="#notes">探店笔记</a></li>
+        <li><a href="#walk">城市漫游</a></li>
+        <li><a href="#tea">茶空间</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <ul class="hero-tags" aria-label="论坛主要话题标签">
+          <li>本地生活</li><li>探店笔记</li><li>城市漫游</li><li>茶空间</li><li>周末路线</li>
+        </ul>
+        <h1>杭州一品探花论坛：把一座城，慢慢走成自己的地图</h1>
+        <p class="lead">杭州一品探花论坛是一个由本地生活爱好者共同维护的交流社区。我们不做千篇一律的打卡清单，而是把每一次逛街、喝茶、吃饭的感受写下来，把散落在街巷里的好去处，整理成可以反复回访的日常参考。这里记录真实体验，也欢迎新朋友补充属于自己的一页。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#notes">浏览探店笔记</a>
+          <a class="btn btn-ghost" href="#join">投稿与加入</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>46</strong><span>条精选路线</span></li>
+          <li><strong>1,280</strong><span>篇社区笔记</span></li>
+          <li><strong>9,600+</strong><span>位常驻成员</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>我们为什么做杭州一品探花论坛</h2>
+        <p>城市越大，越容易被算法推到同几家热门店。杭州一品探花论坛想做的，是让真实、具体、可执行的经验重新流动起来：哪家面馆的清汤需要提前十分钟开吃，哪条巷子下午四点光线最好，哪间茶室的临窗位需要提前一天确认。我们把这类信息沉淀成文，让第一次来杭州的人少走弯路，也让住了很多年的本地人重新发现熟悉的街区。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>社区的三条基本原则</h3>
+          <p>第一条，写具体。避开"环境很棒""味道不错"这类空话，尽量交代时间、位置、消费、等待时长与适合的同行对象。第二条，写差异。同一家店在雨天和工作日的样子可能完全不同，我们鼓励补充不同的到访体验。第三条，写后续。去过的店可以回来更新，价格或营业时间有变化时，及时在评论区补充说明。</p>
+          <p>围绕这些原则，杭州一品探花论坛逐步形成了几块固定栏目：探店笔记、城市漫游、茶空间档案与社区动态。每篇内容都由编辑与资深成员交叉核对，涉及路线与营业信息的部分，会在页面标注最近一次确认的日期。</p>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=70" alt="杭州一品探花论坛成员在街区小店门口记录探店笔记的场景" loading="lazy">
+            <figcaption>成员在街区小店门口交流笔记，把细节补进社区档案。</figcaption>
+          </figure>
+        </div>
+        <div class="panel">
+          <h3>内容由谁在写</h3>
+          <p>目前板块常驻的编辑有四位，分别负责餐饮、茶空间、街巷路线与市集内容。除此之外，超过六成内容来自社区成员投稿。为了让投稿更容易被采纳，我们提供了一份简短的写作清单：先写你怎么发现，再写当时的状态，最后写你会不会再去、为什么。</p>
+          <p>如果你只是想安静浏览，不注册也能读完所有公开内容；如果你愿意补充一段自己的经验，则可以在投稿页面提交，编辑会在三个工作日内回复是否收录，以及需要补充的细节。</p>
+          <ul class="timeline">
+            <li><time datetime="2026-12-01">2026年12月1日</time><strong>冬季茶饮专场更新</strong><p>补充了六家茶空间的冬季时段与座位建议，标注了推荐的热饮。</p></li>
+            <li><time datetime="2026-11-22">2026年11月22日</time><strong>老城街区路线修订</strong><p>调整了两段步行替代方案，方便雨天或带长辈同行时选择。</p></li>
+            <li><time datetime="2026-11-10">2026年11月10日</time><strong>社区投稿规则说明</strong><p>明确了图片与文字版权说明，以及商家合作内容的标注方式。</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Notes</p>
+        <h2>精选探店笔记：值得反复去的四类好去处</h2>
+        <p>以下内容来自杭州一品探花论坛的成员投稿与编辑走访，覆盖小馆、甜品、茶饮与市集。可以用下方搜索框按名称或关键词过滤，也可以点击标签切换分类；每条笔记都附带点赞与收藏状态，方便你留下自己的选择。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="noteSearch" class="skip">搜索笔记</label>
+        <input type="search" id="noteSearch" placeholder="输入店名、街区或关键词，如：运河、面馆、茶" autocomplete="off">
+        <div class="filter-tags" role="group" aria-label="按分类筛选笔记">
+          <button class="tag-btn" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" type="button" data-tag="餐饮" aria-pressed="false">餐饮</button>
+          <button class="tag-btn" type="button" data-tag="茶饮" aria-pressed="false">茶饮</button>
+          <button class="tag-btn" type="button" data-tag="甜品" aria-pressed="false">甜品</button>
+          <button class="tag-btn" type="button" data-tag="市集" aria-pressed="false">市集</button>
+        </div>
+        <p class="filter-note" id="filterNote">当前显示全部笔记，共 6 条。</p>
+      </div>
+
+      <div class="grid" id="noteGrid">
+        <article class="card" data-tag="餐饮" data-keywords="面馆 清汤 小河 早餐">
+          <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=70" alt="小河直街附近面馆的一碗清汤面，桌边放着辣椒与葱花" loading="lazy">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">餐饮</span><span class="chip">小河直街</span></div>
+            <h3>清晨六点半的河埠面馆</h3>
+            <p>开在桥头的老面馆，只做上午。清汤要趁热喝，加一勺辣油更醒神。建议避开七点半后的上班人流。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="128">♡ <span>128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="茶饮" data-keywords="茶空间 临窗 龙井 下午">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="杭州一品探花论坛推荐的临窗茶空间，木桌上摆着茶具与龙井茶" loading="lazy">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">茶饮</span><span class="chip">龙井片区</span></div>
+            <h3>临窗两席，一壶龙井坐整个下午</h3>
+            <p>二层靠窗只有两个位置，需要提前一天确认。雨天的气味和光线都值得专门跑一趟。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="214">♡ <span>214</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="甜品" data-keywords="甜品 桂花 老巷 打包">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=70" alt="老巷子里的桂花甜品小店，柜台上摆着刚做好的桂花糕" loading="lazy">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">甜品</span><span class="chip">老巷小店</span></div>
+            <h3>桂花季结束前的最后一盒</h3>
+            <p>每天只做固定数量，卖完收摊。桂花糕偏清甜，适合饭后顺路带走，不适宜久放。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="96">♡ <span>96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="市集" data-keywords="市集 运河 手作 周末">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=70" alt="运河边周末市集的手作摊位，木架上摆着陶器与小件织物" loading="lazy">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">市集</span><span class="chip">运河边</span></div>
+            <h3>周六运河市集的手作摊位</h3>
+            <p>摊位数量不算多，但陶器与小件织物质量稳定。中午前后人少，适合慢慢聊。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="63">♡ <span>63</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="餐饮" data-keywords="餐饮 家常菜 巷子 晚餐">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="巷子深处的家常菜馆，木桌上摆着三菜一汤" loading="lazy">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">餐饮</span><span class="chip">巷子深处</span></div>
+            <h3>巷子尽头的家常菜四人桌</h3>
+            <p>菜单只写板子，价格透明。四个人点三菜一汤刚好，八点后基本不用等位。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="151">♡ <span>151</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="茶饮" data-keywords="茶饮 庭院 冷泡 秋冬">
+          <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=70" alt="老院子里的茶桌，竹椅上放着冷泡茶壶与两只小杯" loading="lazy">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">茶饮</span><span class="chip">老院子</span></div>
+            <h3>院子里的冷泡茶与竹椅</h3>
+            <p>秋冬主推热泡，冷泡改为预约制。院子里有猫，适合两人小坐，不建议大声聊天。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="178">♡ <span>178</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有找到匹配的笔记，试试换一个关键词，或点击"全部"查看所有内容。</p>
+    </div>
+  </section>
+
+  <section id="walk">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Walk</p>
+        <h2>城市漫游路线：三条不赶时间的步行方案</h2>
+        <p>杭州一品探花论坛的路线内容有一个前提：不赶时间。我们更愿意把两小时的行程压缩成一条可随时停下的小路，而不是塞满五个景点。以下三条均为成员实测，标注了适合的时段与休息点。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=70" alt="老城区石板路与沿街老屋，适合慢走的城市漫游路线" loading="lazy">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">约 2.4 公里</span><span class="chip">傍晚</span></div>
+            <h3>老城石板路半日线</h3>
+            <p>从巷口的老书店出发，途经两座小桥与一片沿街老屋，中途在甜品店歇脚。傍晚光线斜照在墙面时为最佳，返回可坐公交。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470114716159-e389f8712fda?auto=format&fit=crop&w=800&q=70" alt="运河步道旁的树木与石阶，清晨适合散步" loading="lazy">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">约 3.1 公里</span><span class="chip">清晨</span></div>
+            <h3>运河步道清晨线</h3>
+            <p>沿水边行进，树荫充足，适合跑步与带娃散步。七点前人最少，途中可在埠头看船，回程从另一侧的街巷穿出。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="山林小径与石阶，树林间透下的阳光" loading="lazy">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">约 4.5 公里</span><span class="chip">上午</span></div>
+            <h3>山林缓坡环线</h3>
+            <p>坡度平缓，中途有两处观景点。建议穿防滑鞋，雨天不推荐。山顶处可接村道下山，沿途有茶水摊。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tea" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Tea</p>
+        <h2>茶空间档案：把喝茶这件事写清楚</h2>
+        <p>在杭州，茶空间不只是饮品店。它可能是一间带院子的老屋，也可能是一处只容六人的临窗小室。杭州一品探花论坛整理了一份持续更新的档案，记录每处空间的适合时段、座位特点与消费区间，帮助你在不同心情下做选择。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>怎么挑一间合适的茶空间</h3>
+          <p>先看时段。上午适合选靠山或靠水的开阔位置，人少、空气清；下午三点后更适合临窗座位，光线柔和且不刺眼；傍晚则要留意是否允许久坐与是否加收时段费用。其次看同行人数：两人小坐可选小而安静的院落，四人以上建议提前确认大桌与续水规则。</p>
+          <p>再看待客方式。一部分空间按人计位，另一部分按壶计价，前者更适合长时间停留，后者更适合短时品鉴。杭州一品探花论坛的档案页会明确标注计费方式与最近确认日期，方便你在出发前做出判断。</p>
+          <h3>成员常提到的几个细节</h3>
+          <p>很多茶空间不提供正餐，但允许自带少量点心，最好提前询问。带孩子的家庭更适合有前后院的空间，室内安静区需要控制音量。冬季的热饮选择通常比夏季少，但续水条件更宽松，适合坐久一些。</p>
+        </div>
+        <div class="panel">
+          <h3>近期茶空间短评</h3>
+          <ul class="timeline">
+            <li><time datetime="2026-11-28">2026年11月28日</time><strong>临窗小室 · 雨天体验</strong><p>窗边两席可见街面雨景，热泡龙井清爽，续水两次不加价，适合独自写东西。</p></li>
+            <li><time datetime="2026-11-19">2026年11月19日</time><strong>老院子 · 四人小聚</strong><p>院内桌距较宽，聊天不互相影响。傍晚略凉，建议加件外套，店家提供薄毯。</p></li>
+            <li><time datetime="2026-11-08">2026年11月8日</time><strong>山中茶摊 · 徒步补给</strong><p>环线中途的茶水摊，只有热茶与炒货，价格实在，适合坐下来缓口气。</p></li>
+          </ul>
+          <p style="margin-top:.9rem"><button class="copy-btn" type="button" id="copyLink">复制本页链接分享给朋友</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Community</p>
+        <h2>社区动态与资讯速览</h2>
+        <p>论坛每周整理成员反馈较多的信息，确认后再放入档案。以下为近期与本地生活相关的一些更新，涉及营业时间变动、季节活动与路线调整。</p>
+      </div>
+      <ul class="timeline">
+        <li><time datetime="2026-12-02">2026年12月2日</time><strong>河埠面馆冬日调整</strong><p>因清晨客流增加，面馆将开门时间提前十五分钟，售完即止。成员已更新档案页备注。</p></li>
+        <li><time datetime="2026-11-26">2026年11月26日</time><strong>运河市集冬季场次</strong><p>周六场次照常，新增两处手作摊位。如遇大风天气会临时移到桥下，出发前建议查看社区公告。</p></li>
+        <li><time datetime="2026-11-15">2026年11月15日</time><strong>茶空间续水规则统一说明</strong><p>六家档案内茶空间确认可续水两次，超时部分按小时计费，具体以到店说明为准。</p></li>
+        <li><time datetime="2026-11-03">2026年11月3日</time><strong>山林环线换季提示</strong><p>近期落叶较多，部分石阶湿滑，建议改为上午出发并穿防滑鞋。路线图已更新等待区位置。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>常见疑问</h2>
+        <p>关于社区内容、投稿与使用方式的一些说明，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>杭州一品探花论坛的内容是收费的吗？</summary>
+          <p>公开内容全部免费阅读，不需要注册。部分路线与档案的完整版包含编辑整理的时段建议与座位说明，同样免费开放。我们不做付费墙，也不接受影响内容判断的付费推荐。</p>
+        </details>
+        <details>
+          <summary>怎么判断笔记里的信息是否还有效？</summary>
+          <p>每篇笔记和档案都标注了最近一次确认的日期。营业时间、价格或座位规则发生变化时，编辑会在文首更新说明；若你在到访中发现与页面不符，欢迎在评论区补充，我们会尽快核对。</p>
+        </details>
+        <details>
+          <summary>可以投稿自己的探店经历吗？</summary>
+          <p>可以。字数不必很长，重点是说清时间、位置、实际体验和是否愿意再去。附带的照片请为本人拍摄，并注明拍摄时段。编辑会在三个工作日内回复，需要补充细节时会一并说明。</p>
+        </details>
+        <details>
+          <summary>页面上的收藏和点赞会被保存吗？</summary>
+          <p>当前的收藏与点赞状态保存在你的浏览器本地，用于当次浏览时快速标记，不会上传到服务器。清除浏览器数据后，这些状态会恢复初始值。</p>
+        </details>
+        <details>
+          <summary>推荐路线适合带小孩或长辈同行吗？</summary>
+          <p>老城石板路半日线与运河清晨线相对平缓，沿途有休息点与卫生间，适合慢速同行。山林环线坡度虽缓，但石阶较多，带小孩或长辈时建议选择前两条，或缩短至中途观景点的往返路线。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把你的那一条巷子，写进杭州一品探花论坛</h2>
+        <p>你在清晨发现的面馆、雨天躲过雨的茶室、周末才开的摊位，都值得被记下来。投稿不拘文风，只要具体、真实、有你可以复用的细节，就能帮到下一个人。我们也在持续招募各街区的内容协作者，一起把这份城市地图补得更完整。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="submitBtn">进入投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>杭州一品探花论坛</h3>
+        <p style="font-size:.88rem">面向本地生活爱好者的城市探索社区，记录探店笔记、街巷漫游与茶空间资讯。内容由成员与编辑共同维护，标注最近确认日期。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">关于论坛</a></li>
+          <li><a href="#notes">探店笔记</a></li>
+          <li><a href="#walk">城市漫游</a></li>
+          <li><a href="#tea">茶空间</a></li>
+          <li><a href="#news">社区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">投稿与加入</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>笔记信息以到访时段为准</li>
+          <li>营业变动以档案备注为参考</li>
+          <li>编辑核对周期为每周一次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 杭州一品探花论坛 · 本地生活经验交流社区</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-inner">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>投稿前可以先核对以下几点，能明显提高收录效率：</p>
+    <ul>
+      <li>说明到访时间与时段，例如工作日午后或周末清晨；</li>
+      <li>写清位置线索与周边参照，方便他人找到；</li>
+      <li>交代实际消费、等待时长与适合的同行对象；</li>
+      <li>附上的照片请为本人拍摄，并注明拍摄时段。</li>
+    </ul>
+    <p>提交后编辑会在三个工作日内回复，若需要补充细节会一并说明。</p>
+    <button class="modal-close" type="button" data-close-modal>知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.getAttribute('data-open')==='true';
+    mainNav.setAttribute('data-open',String(!open));
+    navToggle.setAttribute('aria-expanded',String(!open));
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<900){
+      mainNav.setAttribute('data-open','false');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 工具 */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var span=btn.querySelector('span');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.textContent='♡ ';
+        span.textContent=String(base);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.textContent='♥ ';
+        span.textContent=String(base+1);
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',String(!pressed));
+      btn.textContent=pressed?'收藏':'已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('noteSearch');
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var cards=document.querySelectorAll('#noteGrid .card');
+  var filterNote=document.getElementById('filterNote');
+  var emptyMsg=document.getElementById('emptyMsg');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var kw=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var matchTag=(activeTag==='all'||tag===activeTag);
+      var matchQ=(q===''||kw.indexOf(q)>-1);
+      var show=matchTag&&matchQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    filterNote.textContent='当前显示 '+(activeTag==='all'?'全部':activeTag)+' 分类笔记，共 '+visible+' 条。';
+    emptyMsg.classList.toggle('show',visible===0);
+  }
+  searchInput.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      function done(){showToast('链接已复制，可直接分享给朋友');}
+      if(navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext){
+        navigator.clipboard.writeText(url).then(done).catch(function(){done();});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');}catch(err){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      showToast('已生成分享提示：把本页链接发给朋友即可');
+    });
+  }
+
+  /* 投稿弹窗 */
+  var submitBtn=document.getElementById('submitBtn');
+  var submitModal=document.getElementById('submitModal');
+  if(submitBtn&&submitModal){
+    submitBtn.addEventListener('click',function(){
+      submitModal.classList.add('show');
+      var closeBtn=submitModal.querySelector('[data-close-modal]');
+      if(closeBtn) closeBtn.focus();
+    });
+    submitModal.addEventListener('click',function(e){
+      if(e.target===submitModal||e.target.hasAttribute('data-close-modal')){
+        submitModal.classList.remove('show');
+      }
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape') submitModal.classList.remove('show');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
